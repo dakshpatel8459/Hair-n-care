@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="lightBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f8f7ff" />
+      <stop offset="100%" stop-color="#eff6ff" />
+    </linearGradient>
+    <radialGradient id="lavenderOrb" cx="78%" cy="28%" r="42%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="skyOrb" cx="22%" cy="76%" r="38%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#lightBg)" />
+  <rect width="1600" height="900" fill="url(#lavenderOrb)" />
+  <rect width="1600" height="900" fill="url(#skyOrb)" />
+  <path
+    d="M980 900 C 1020 650, 1150 520, 1240 340 C 1310 200, 1430 120, 1600 95 L 1600 900 Z"
+    fill="#ede9fe"
+    fill-opacity="0.7"
+  />
+  <path
+    d="M1140 900 C 1185 700, 1300 560, 1395 400 C 1460 285, 1525 220, 1600 190 L 1600 900 Z"
+    fill="#dbeafe"
+    fill-opacity="0.65"
+  />
+</svg>

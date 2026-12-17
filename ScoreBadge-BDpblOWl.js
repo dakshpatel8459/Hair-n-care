@@ -1,0 +1,1 @@
+import{j as t,n as l}from"./index-Cp3CuNWY.js";function r({score:e}){const n=e==null?"Unclear Image":`${e} / 100`;return t.jsx("span",{className:`inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold ${l(e)}`,children:n})}export{r as S};
